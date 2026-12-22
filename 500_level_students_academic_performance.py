@@ -167,7 +167,9 @@ plt.title("Distribution of Students' Exam Scores")
 plt.xlabel("Exam Scores")
 plt.ylabel("Number of Students")
 plt.tight_layout()
+
 plt.show()
+plt.savefig("visualisations/exam_score_histogram.png")
 
 # BAR CHART OF STUDENTS IN EACH DEPARTMENT
 students["Department"].value_counts().plot(kind="bar")
@@ -178,6 +180,7 @@ plt.ylabel("Number of Students")
 plt.xticks(rotation=45)
 plt.tight_layout()
 plt.show()
+plt.savefig("visualisations/students_per_department.png")
 
 # LINE PLOT OF EXAM SCORES
 students["Exam_Score"].plot(kind="line", marker="o")
@@ -187,6 +190,7 @@ plt.xlabel("Student ID")
 plt.ylabel("Exam Score")
 plt.tight_layout()
 plt.show()
+plt.savefig("visualisations/students_exam_scores.png")
 
 # SCATTER PLOT OF STUDY HOURS AGAINST EXAM SCORES
 students.plot(
@@ -200,6 +204,7 @@ plt.xlabel("Study Hours")
 plt.ylabel("Exam Scores")
 plt.tight_layout()
 plt.show()
+plt.savefig("visualisations/study_hours_vs_exam_scores.png")
 
 # LAYER TWO HISTOGRAMS WITH TRANSPARENCY AND LEGEND
 pass_scores = students.loc[
@@ -219,6 +224,7 @@ plt.ylabel("Number of Students")
 plt.legend()
 plt.tight_layout()
 plt.show()
+plt.savefig("visualisations/exam_scores_by_performance.png")
 
 # IDENTIFY MISSING VALUES
 print("\nMISSING VALUES")
