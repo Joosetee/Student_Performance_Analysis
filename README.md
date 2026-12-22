@@ -31,6 +31,25 @@ This project explores the academic performance of 500-level university students 
 - Data visualisation
 
 ## Charts and Visualisations
+### 1. Exam Score Distribution
+
+![Exam Score Histogram](visualisations/exam_score_histogram.png)
+
+### 2. Number of Students per Department
+
+![Students per Department](visualisations/students_per_department.png)
+
+### 3. Students' Exam Scores
+
+![Students Exam Scores](visualisations/students_exam_scores.png)
+
+### 4. Study Hours vs Exam Scores
+
+![Study Hours vs Exam Scores](visualisations/study_hours_vs_exam_scores.png)
+
+### 5. Exam Score Distribution by Performance Category
+
+![Exam Scores by Performance](visualisations/exam_scores_by_performance.png)
 
 - Histogram
 - Bar Chart
