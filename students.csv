@@ -1,0 +1,13 @@
+Student_ID,Name,Department,Semester,Study_Hours,Exam_Score,Attendance,Performance
+101,Ada,Sociology,First,5,75,90.0,Pass
+102,John,Computer Science,First,8,88,95.0,Pass
+103,Mary,Economics,First,4,65,80.0,Needs Improvement
+104,Peter,Sociology,Second,6,80,85.0,Pass
+105,Grace,Computer Science,Second,9,92,98.0,Pass
+106,David,Economics,Second,3,55,70.0,Needs Improvement
+107,Esther,Sociology,First,7,85,92.0,Pass
+108,Samuel,Computer Science,First,5,72,88.0,Needs Improvement
+109,Ruth,Economics,Second,6,78,85.0,Pass
+110,Daniel,Sociology,Second,2,45,60.0,Needs Improvement
+111,Faith,Computer Science,Second,7,84,84.3,Pass
+112,Michael,Economics,First,4,68,84.3,Needs Improvement
