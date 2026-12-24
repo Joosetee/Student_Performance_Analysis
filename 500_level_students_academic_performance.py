@@ -161,6 +161,8 @@ print(students_multi.loc[("Sociology", "First")])
 
 
 # HISTOGRAM OF EXAM SCORES
+plt.figure(figsize=(8, 5))
+
 students["Exam_Score"].hist()
 
 plt.title("Distribution of Students' Exam Scores")
@@ -168,10 +170,12 @@ plt.xlabel("Exam Scores")
 plt.ylabel("Number of Students")
 plt.tight_layout()
 
+plt.savefig("visualisations/exam_score_histogram.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("visualisations/exam_score_histogram.png")
 
 # BAR CHART OF STUDENTS IN EACH DEPARTMENT
+plt.figure(figsize=(8, 5))
+
 students["Department"].value_counts().plot(kind="bar")
 
 plt.title("Number of Students per Department")
@@ -179,20 +183,26 @@ plt.xlabel("Department")
 plt.ylabel("Number of Students")
 plt.xticks(rotation=45)
 plt.tight_layout()
+
+plt.savefig("visualisations/students_per_department.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("visualisations/students_per_department.png")
 
 # LINE PLOT OF EXAM SCORES
+plt.figure(figsize=(8, 5))
+
 students["Exam_Score"].plot(kind="line", marker="o")
 
 plt.title("Students' Exam Scores")
 plt.xlabel("Student ID")
 plt.ylabel("Exam Score")
 plt.tight_layout()
+
+plt.savefig("visualisations/students_exam_scores.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("visualisations/students_exam_scores.png")
 
 # SCATTER PLOT OF STUDY HOURS AGAINST EXAM SCORES
+plt.figure(figsize=(8, 5))
+
 students.plot(
     kind="scatter",
     x="Study_Hours",
@@ -203,10 +213,13 @@ plt.title("Study Hours vs Exam Scores")
 plt.xlabel("Study Hours")
 plt.ylabel("Exam Scores")
 plt.tight_layout()
+
+plt.savefig("visualisations/study_hours_vs_exam_scores.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("visualisations/study_hours_vs_exam_scores.png")
 
 # LAYER TWO HISTOGRAMS WITH TRANSPARENCY AND LEGEND
+plt.figure(figsize=(8, 5))
+
 pass_scores = students.loc[
     students["Performance"] == "Pass", "Exam_Score"
 ]
@@ -223,8 +236,9 @@ plt.xlabel("Exam Scores")
 plt.ylabel("Number of Students")
 plt.legend()
 plt.tight_layout()
+
+plt.savefig("visualisations/exam_scores_by_performance.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("visualisations/exam_scores_by_performance.png")
 
 # IDENTIFY MISSING VALUES
 print("\nMISSING VALUES")
